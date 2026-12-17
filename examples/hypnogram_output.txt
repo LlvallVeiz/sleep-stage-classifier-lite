@@ -1,0 +1,7 @@
+simulated night: 8.0 h, 960 epochs of 30 s
+  Wake    5.9%  (  28.5 min)
+  N1      8.2%  (  39.5 min)
+  N2     45.8%  ( 220.0 min)
+  N3     17.7%  (  85.0 min)
+  REM    22.3%  ( 107.0 min)
+sleep efficiency: 94.1%

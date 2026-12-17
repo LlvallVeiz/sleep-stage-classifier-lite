@@ -1,0 +1,31 @@
+sleep-stage-classifier-lite
+synthetic single-channel EEG - educational only, not a medical device
+dataset: 600 epochs (120/stage, 30 s each, 100 Hz)
+train/test: 420/180 epochs (stratified 70/30)
+
+accuracy      : 0.944
+cohen's kappa : 0.931
+macro F1      : 0.944
+
+per-stage precision / recall / F1:
+  Wake  1.000 / 1.000 / 1.000
+  N1    0.842 / 0.889 / 0.865
+  N2    1.000 / 1.000 / 1.000
+  N3    1.000 / 1.000 / 1.000
+  REM   0.882 / 0.833 / 0.857
+
+confusion matrix (rows=true, cols=predicted):
+         Wake    N1    N2    N3   REM
+  Wake     36     0     0     0     0
+  N1        0    32     0     0     4
+  N2        0     0    36     0     0
+  N3        0     0     0    36     0
+  REM       0     6     0     0    30
+
+overnight hypnogram: 960 epochs, epoch agreement 0.966, sleep efficiency 94.1%
+  Wake    5.9% of night
+  N1      8.2% of night
+  N2     45.8% of night
+  N3     17.7% of night
+  REM    22.3% of night
+preview written to assets/preview.png
